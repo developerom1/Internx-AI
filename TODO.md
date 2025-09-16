@@ -1,0 +1,3 @@
+- [x] Check git status
+- [x] Push changes to GitHub repository
+- [x] Create pull request if needed (merged directly to master)
